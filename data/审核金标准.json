@@ -1,0 +1,175 @@
+[
+  {
+    "id": 36,
+    "data": {
+      "text": "张三毕业于北京大学。"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 2,
+              "text": "张三",
+              "labels": [
+                "人名"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 5,
+              "end": 9,
+              "text": "北京大学",
+              "labels": [
+                "地名"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "data": {
+      "text": "李四在上海的阿里巴巴工作。"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 2,
+              "text": "李四",
+              "labels": [
+                "人名"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 3,
+              "end": 5,
+              "text": "上海",
+              "labels": [
+                "地名"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 6,
+              "end": 10,
+              "text": "阿里巴巴",
+              "labels": [
+                "组织机构"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "data": {
+      "text": "王五去过美国留学。"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "value": {
+              "start": 0,
+              "end": 2,
+              "text": "王五",
+              "labels": [
+                "人名"
+              ]
+            },
+            "id": "o31Cph9MYc",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "start": 4,
+              "end": 6,
+              "text": "美国",
+              "labels": [
+                "地名"
+              ]
+            },
+            "id": "cHbms2nUF6",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "origin": "manual"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "data": {
+      "text": "赵六在淮安的公司上班。"
+    },
+    "annotations": [
+      {
+        "result": [
+          {
+            "value": {
+              "start": 0,
+              "end": 2,
+              "text": "赵六",
+              "labels": [
+                "人名"
+              ]
+            },
+            "id": "OZTck0E2Wg",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "start": 3,
+              "end": 5,
+              "text": "淮安",
+              "labels": [
+                "地名"
+              ]
+            },
+            "id": "RSiAJJtDp7",
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "origin": "manual"
+          }
+        ]
+      }
+    ]
+  }
+]
