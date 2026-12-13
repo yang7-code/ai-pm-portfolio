@@ -98,10 +98,8 @@ ai-pm-portfolio/
 ├─ 标注规范文档_NER_v1.0.md
 ├─ 标注平台PRD_文本标注_v1.0.md
 ├─ 标注数据分析报告.md
-├─ assets/
-│  ├─ label-distribution.png
-│  ├─ quality-overview.png
-│  └─ ai-preannotation.png
+├─ 01_overview.sql ~ 06_data_quality.sql   （6 个查询脚本）
+├─ label-distribution.png / quality-overview.png / ai-preannotation.png
 ├─ data/
 │  ├─ 标注分析.db
 │  ├─ 标注结果_明细.csv
@@ -111,13 +109,6 @@ ai-pm-portfolio/
 │  ├─ 简历实体标注.json
 │  ├─ 审核裁决报告.csv
 │  └─ 审核金标准.json
-├─ sql/
-│  ├─ 01_overview.sql
-│  ├─ 02_label_distribution.sql
-│  ├─ 03_quality.sql
-│  ├─ 04_advanced.sql
-│  ├─ 05_reviews.sql
-│  └─ 06_data_quality.sql
 └─ scripts/
    └─ verify_metrics.py
 ```
@@ -130,7 +121,7 @@ ai-pm-portfolio/
 
 1. 打开 `data/标注分析.db`；
 2. 点“执行 SQL”；
-3. 依次运行 `sql/01_overview.sql` ~ `sql/06_data_quality.sql`；
+3. 依次运行根目录下的 `01_overview.sql` ~ `06_data_quality.sql`；
 4. 对照 [数据分析报告](标注数据分析报告.md) 的结果表。
 
 ### 方式二：Python
